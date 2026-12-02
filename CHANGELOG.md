@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5.0 — 2026-12-02
+
+- Adds an optional decision reference for 37 techniques across scroll-driven storytelling, guided stories, visual motion, disclosure and comparison, and spatial experiences.
+- Gives each technique a reason to consider it, a comparison or guardrail, and an observable acceptance check. Use the existing object-map gate and decision record for consequential choices.
+
 ## 2.4.2 — 2026-12-02
 
 - Adds landing-page decision guidance for scrollytelling and scroll effects, including simpler alternatives, fallbacks, and checks for comprehension, findability, accessibility, and performance.

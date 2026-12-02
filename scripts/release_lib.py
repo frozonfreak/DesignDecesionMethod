@@ -40,6 +40,7 @@ INCLUDE_FILES = (
     "references/accessibility.md",
     "references/ai-interfaces.md",
     "references/audience-and-page-patterns.md",
+    "references/interaction-decisions.md",
     "references/modern-design.md",
     "references/routing.md",
     "references/sources.md",
