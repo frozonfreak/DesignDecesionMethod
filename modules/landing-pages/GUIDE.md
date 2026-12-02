@@ -1,6 +1,6 @@
 # Landing pages — ULPG module
 
-**Module version:** 0.4.0 · **Integration revision:** 1 · **DDM candidate:** 2.4.0
+**Module version:** 0.4.0 · **Integration revision:** 1 · **DDM release:** 2.4.2
 
 This is the integrated Universal Landing Page Guide (ULPG) v0.4.0. Its twenty numbered sections retain their source wording and MUST/SHOULD/MAY levels. The source has section identifiers, not individual requirement IDs; migration IDs in `traceability.json` identify source lines without pretending they were upstream IDs. See [provenance](PROVENANCE.md) and the retained [license](LICENSE).
 
@@ -16,7 +16,7 @@ DDM owns the general method, system-selection precedence and object-map gate. Th
 |---|---|---|
 | 3, 4, 8 | Context, hierarchy, entry patterns, discovery, journeys, actions or consent UI | [Entry and navigation](entry-and-navigation.md) |
 | 5, 7, 9, 14 | Copy, density, identity, evidence, freshness or page-type adaptation | [Content and trust](content-and-trust.md) |
-| 6, 10, 11 | Media, demos, accessibility, responsive/localized content or motion | [Interaction and demonstrations](interaction-and-demonstrations.md) |
+| 6, 10, 11 | Media, demos, scrollytelling, accessibility, responsive/localized content or motion | [Interaction and demonstrations](interaction-and-demonstrations.md) |
 | 12, 13 | Performance, scripts, field/lab evidence or discoverability | [Technical quality](technical-quality.md) |
 | 2, 15–18 | Requirement levels, acceptance, validation, non-regression or conflicts | [Validation](validation.md) |
 | 1, 19, 20 | Purpose, principle and glossary | This file |

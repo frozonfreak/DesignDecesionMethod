@@ -16,7 +16,7 @@ The opening points above are also published as a page from the `docs/` folder: h
 
 The agent procedure routes UI work across OOUX, GOV.UK, Carbon, Material 3, platform guidelines, and a project's own rules. When relationships shape structure, it requires a short object map and decision record before layout, and it ends with an honest validation status. It does not rank those sources, copy their branding, or claim research or compliance it has not done. This README is for people. The agent reads `SKILL.md`.
 
-Current release: 2.4.1.
+Current release: 2.4.2.
 
 ## Contents
 
@@ -45,7 +45,7 @@ design-decision-method/
 
 ## Integrated landing-page module
 
-DDM 2.4.0 includes ULPG v0.4.0 as a first-class, conditionally loaded module, integration revision 1. Copy the entire package, including `modules/`, when installing; agents without skill support must keep that folder alongside the core references. Unrelated work does not load it. Small edits reuse established decisions and assess only affected requirements.
+DDM includes ULPG v0.4.0 as a first-class, conditionally loaded module, integration revision 1. Copy the entire package, including `modules/`, when installing; agents without skill support must keep that folder alongside the core references. Unrelated work does not load it. Small edits reuse established decisions and assess only affected requirements.
 
 `modules/landing-pages/GUIDE.md` routes to entry-and-navigation.md, content-and-trust.md, interaction-and-demonstrations.md, technical-quality.md and validation.md. All twenty ULPG sections retain their wording and levels. `traceability.md` and `traceability.json` map section/requirement retention; `PROVENANCE.md` records source and boundaries. `references.md`, LICENSE, templates (page-brief.md, review.md, decision-record.md, performance-budget.md and third-party-inventory.md), and examples (editorial-review.md and entry-pattern-regression.md) travel with the module. The module remains internally versioned separately from DDM; Web HIG is independent.
 
@@ -101,7 +101,7 @@ skills-ref validate ./design-decision-method
 
 `evals/evals.json` holds seventeen prompts: the original ten and seven communication/landing-page cases. Give the performing agent only the `prompt` field. Do not include `expected_output` or `expectations`; those are grader-only. Run each prompt in a separate context. Case 10, "Design a logo for my bakery.", is an automatic-trigger test: do not mention or force-load this method in that prompt. Keep normal skill discovery available to test whether the method stays unused. This does not measure usability or time saved.
 
-The original ten cases have not been run for 2.2.5, all seventeen remain unrun for 2.3.0, and paired comparisons against 2.4.0 remain unrun. Release 2.4.1 is a source-record refresh and was not part of that comparison. No behavioural comparison, non-regression claim or user-outcome result is reported. A package check cannot show whether an object map happened before layout, or whether a task is usable. Report proposed, heuristic, automated, manual, and user-research evidence separately.
+The original ten cases have not been run for 2.2.5, all seventeen remain unrun for 2.3.0, and paired comparisons against 2.4.0 remain unrun. Release 2.4.1 refreshed source records. The 2.4.2 scrollytelling guidance has yet to be evaluated in agent runs or with page users. No behavioural comparison, non-regression claim or user-outcome result is reported. A package check cannot show whether an object map happened before layout, or whether a task is usable. Report proposed, heuristic, automated, manual, and user-research evidence separately.
 
 For the planned baseline/candidate comparison:
 

@@ -8,6 +8,28 @@ These DDM heuristics supplement section 6 without changing ULPG's requirement le
 
 On mobile, a large demonstration can follow the first viewport if essential context and relevant actions remain easy to reach. This is a contextual choice, not a fold height or text/image ratio rule.
 
+### Scrollytelling and scroll effects
+
+Use scrollytelling when a purposeful sequence helps visitors understand a process, transformation, or story. Start with readable vertical sections, labelled stills, or explicit steps. Compare an enhanced version with the simplest suitable option using the same facts and actions. Keep direct routes to key information and actions as described in section 4.3. Apply sections 6.1, 10, and 11 to the demonstration, accessibility, and enhancement. Where adopted, use Web HIG for implementation and conformance.
+
+| Technique | When it earns its place |
+| --- | --- |
+| Scrollytelling | Each section adds information in an order that helps readers understand the subject. The story can work with static visuals. |
+| Scroll-driven animation | Scroll position controls animation progress and the intermediate states convey useful information. Use labelled steps when a few discrete states explain the same change. |
+| Parallax scrolling | Layers moving at different speeds serve a specific spatial or editorial purpose. Remove nonessential parallax in the reduced-motion experience. |
+| Scroll-triggered animation | A scroll threshold starts a time-based effect that helps orient or direct attention. Keep content and controls available before the effect runs. |
+| Scroll scrubbing | Moving forward and backward through a scroll-driven animation helps visitors inspect a change. Make key states directly available through labelled steps or stills. |
+| Sticky scroll animation | Keeping a shared visual in view helps connect it to successive explanations. Use a stacked layout where pinning crowds reading space or obscures focus. |
+| Horizontal scroll storytelling | Sideways progression communicates a meaningful spatial relationship or timeline. Preserve normal page scrolling and provide a readable linear layout at narrow or zoomed viewports. |
+| Scroll-driven image sequences | Motion explains a physical change a few stills or a user-controlled video would explain less well. Preserve meaningful key frames in the fallback and measure transfer, decoding, and rendering costs. |
+| Scroll morphing | A change in shape, size, or position helps visitors follow the same object across states. Identify the start and end states and check rendering cost on a representative device. |
+
+Record the visitor goal, why sequence or motion helps, the simpler option considered, the reduced-motion and unavailable-media experience, and the acceptance criteria in the existing decision record. A routine decorative effect only needs a decision record if it changes hierarchy, access to content, or how people act.
+
+Check whether visitors can explain the intended point, find a specific detail, and reach the relevant action. Scroll depth describes exposure and leaves comprehension unverified. Check keyboard and touch use, focus visibility, reflow at zoom, reduced motion, and slow or failed media as applicable. For media-heavy or continuously animated sections, check scroll smoothness on a representative device and use section 12 for performance evidence.
+
+Research supports treating guided reading and independent lookup as distinct visitor goals. Studies of privacy policies and medical data stories inform that choice, with outcomes specific to those interfaces. Test the selected treatment in the project context. Use the W3C draft for the distinction between scroll-driven and scroll-triggered timing. [Narrative Visualization](https://vis.stanford.edu/papers/narrative.html) · [Privacy policy study](https://arxiv.org/abs/2603.04367) · [Medical visualization study](https://doi.org/10.1016/j.cag.2023.06.011) · [W3C Scroll-driven Animations](https://www.w3.org/TR/scroll-animations/)
+
 ## 6. Visual representation
 
 Select representations by their communicative purpose:
