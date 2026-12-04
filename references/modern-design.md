@@ -50,3 +50,13 @@ For complex charts/maps, consult data-visualization guidance and validate units,
 ## Define modernity through fitness
 
 Accept visual trends only when they serve the experience and satisfy applicable quality requirements. Do not mandate gradients, glass effects, oversized type, bento grids, animation or card layouts. Support expressive and restrained designs equally when justified. Review the resulting interface for content sufficiency, coherence, platform fit and purpose-specific outcomes; framework citations alone do not establish design quality.
+
+## Buying directly or negotiating terms
+
+For a repeat purchase of a known pack, compare quick add with opening the detail page. When a variant changes fit, price or terms, compare the same purchase with those facts visible before selection. Photos may support a quick visual choice. Try aligned attributes when shoppers must compare dimensions or terms across variants. Use a short guest path as the baseline. Consider account-first when a verified account determines eligibility to order.
+
+**Proposed check.** Ask a shopper to choose a suitable variant, explain the total or which charges remain estimates, edit the selection and identify when the order became binding. Use project and provider guidance for checkout behaviour.
+
+**Negotiated listing example.** Verify the smallest map before choosing routes. One listing can receive several proposals. Each proposal has a sequence of revisions. An agreement refers to the accepted revision. In this example the buyer submits revisions and the owner accepts or requests changes. Once accepted, both can inspect the agreement and neither can revise that offer. Substitute the project's actual permissions and lifecycle.
+
+Compare one current-offer view showing status and next action with a chronological thread when negotiation history explains a change. Consider a separate revision view when users need to inspect earlier terms in full. Ask each party to locate the current offer, explain what changed since the last revision, and identify who can act. Repeat after acceptance to check that both recognize the final terms and the absence of a revision action.

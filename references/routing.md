@@ -16,6 +16,8 @@ These are recommendations from this skill, not exclusive capabilities of the ups
 | Choosing how people follow a story, inspect an object, compare states or explore details | [Interaction and storytelling decisions](interaction-decisions.md) | Compare viable patterns and define observable outcomes | Choosing a technique before identifying the user goal and the information it would reveal |
 | Any AI or agent feature | `ai-interfaces.md` | Capability clarity, provenance, correction, authorised actions | Adding AI controls to non-AI products |
 
+For catalog lookup, exploration and location choices, see [finding an item](interaction-decisions.md#finding-an-item-in-a-collection). For routine entry, submissions and queues, see [organizing operational work](interaction-decisions.md#organizing-operational-work). For purchases and proposals, see [buying directly or negotiating terms](modern-design.md#buying-directly-or-negotiating-terms). For generated edits, see [choosing how to review an edit](ai-interfaces.md#choosing-how-to-review-an-edit).
+
 ## Context changes the choice
 
 - **Portfolio or marketing site.** Clarify the visitor's questions and routes with content-first guidance. Produce a map only when relationships among projects or services affect the navigation or page structure being designed. Do not invent an operational dashboard, and do not assume the map must be skipped.

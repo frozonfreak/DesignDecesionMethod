@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.6.0 — 2026-12-04
+
+- Adds optional comparisons and proposed acceptance tasks for collection discovery, operational work, direct purchase and negotiation, and AI editing.
+- Adds six unrun evaluation cases, including a narrow edit that can skip object mapping.
+
 ## 2.5.0 — 2026-12-02
 
 - Adds an optional decision reference for 37 techniques across scroll-driven storytelling, guided stories, visual motion, disclosure and comparison, and spatial experiences.

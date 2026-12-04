@@ -1,22 +1,22 @@
 {
-  "version": "2.5.0",
-  "updated": "2026-12-02",
+  "version": "2.6.0",
+  "updated": "2026-12-04",
   "modules": {
     "landing-pages": {
       "version": "0.4.0",
       "integration_revision": 1
     }
   },
-  "canonical_sha256": "4cf08ac7b96a6cbbcfeae2d5040adf84ddc519638e0edeb7cc06dd1d7e44ca73",
+  "canonical_sha256": "3888d5a1d549e4b99bb0cb4e6362296433771e82a53817e8cbac7584978c102c",
   "algorithm": "SHA-256 of sorted relative UTF-8 paths, NUL, exact file bytes, NUL; excludes manifest",
   "files": {
-    "CHANGELOG.md": "690fbf0d67258864fd76092b42fe2626adcf99b6dc68aff5860fd18320e5c1ca",
+    "CHANGELOG.md": "363f13f65409754ddd6ed294b89d43da3a8f9de1e98732906fb086fc5880c23e",
     "LICENSE": "04cc7f554dfcc8d63ec42721dce4c549c092c051a17005ef5708677731ecf682",
-    "README.md": "c90adbfa82d7b4e7cc0ace5acf51f369db29882e50af2acdfbf54d756abbc6a7",
-    "SKILL.md": "ba902982e1d53e12b46294cfab844dec7d2fe1b7676d144d298d73836e70a8cb",
+    "README.md": "0fcd9594cc5057543904eb887c959ba224793e8a3d58d7d41096bdc5f1b1734d",
+    "SKILL.md": "6f097f105e0721b1917d22497e1533f46b34f030fccc7d4867671356ca1e6329",
     "agents/openai.yaml": "39407aabd0d553c81405fa0e27dda00d5b7ce23c3680bfb700531ea15db6f631",
     "assets/design-record-template.md": "be75e618e0ae6d25e2e1c0dd55f0f2933ba0948f27550e0eedc7bdba113d974d",
-    "evals/evals.json": "c7fc13e8c4398892f8794b1966c10f1a01626cd1a64251a709991b664fa3d7dc",
+    "evals/evals.json": "3d2f2a12a7a76feffbc2d8fa4f721ffabc8d4eb91014cfcc34a0e89737fcbdff",
     "evals/landing-pages/cases.json": "80fa1375a941b5d0b43a5ab0e5deb57bd956fba4c6f11625127455b7395d33f8",
     "evals/landing-pages/protocol.md": "2a3e64cfe27fcb3d5c9afeb2dc861474d2705b4201634ac1237ae054fe59a752",
     "modules/landing-pages/GUIDE.md": "64e1849bab3c522221653b981d5aa116eff6c3e78e1a5af8286fe2f5291572bd",
@@ -39,12 +39,12 @@
     "modules/landing-pages/validation.md": "680fbf6af0d226c7c8ee3a1b300a210e0f97077f2967f7b6707b58680bf3d7dd",
     "references/acceptance-and-validation.md": "4db3daa504df129a84f4e548baa77150b822df4fe3d821516c86700527276b8d",
     "references/accessibility.md": "484f740c994ee3d0f677cd2a124ba2ea2b72a67e710a8d3a7be7c3b36585f2f6",
-    "references/ai-interfaces.md": "e05576315006bb0d3d8ce2d071b2972920ce8695df1899039f32f7806dbdedd0",
+    "references/ai-interfaces.md": "6a1849ea0d64442e8efca7516c6ccb7c15f714877e4252a7d07e9132f946b40b",
     "references/audience-and-page-patterns.md": "1f80b99705cfc3ed6fe58f3472af13dc1affb07da61cd9ee37594b156a557d08",
-    "references/interaction-decisions.md": "e146f30318ef2fcb7e49559a7114635bdc2eed922253fed7b8f6fa6e7aa9079d",
-    "references/modern-design.md": "5e35952e20b1b8ec525d14684384dc7d8dc19ada73fb7c4441e297e1b102c1b1",
-    "references/routing.md": "ca996f4d53f5c53150baf73e6e1c2f5e1f15ac61b57e3deb4e266c6acc04ede9",
-    "references/sources.md": "9014c19e355e80bc54af8d6d4d557f97954a253207a47e0192321267b760d40c",
+    "references/interaction-decisions.md": "a15f40e09b7f7495d179f9e9cb6285cc1cfbd6dfcd72bda651bd8d2688bb29d3",
+    "references/modern-design.md": "e20aea76e6451b48e458e21ea2c74a7c0570a48c710f62290568b0533bc9dd58",
+    "references/routing.md": "6733eaecac52cfd25e7add62d10537b2872c9b52dc8e503c9370189a117b0e26",
+    "references/sources.md": "80945873e6bbc025a3c2a7fb27ff0df0130f32c62f60e678a502a65a66fdfb23",
     "references/visual-systems.md": "5d264b700ed15e2746a9ec5f654e155f99dc06e19be0c3d3f57b34cc25c0025b"
   }
 }

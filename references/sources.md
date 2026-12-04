@@ -63,3 +63,14 @@ Cursor skill directories were checked against https://cursor.com/docs/skills on 
 ## Evals
 
 `evals/evals.json` ships test prompts. The performing agent receives only each case's `prompt`. `expected_output` and `expectations` are for the grader. Case 10 is an automatic-trigger test: do not name or invoke this method in that prompt. Presence of the file is not evidence that the cases have run. Report actual run scope and results separately, and do not imply a comparison or user-study outcome.
+
+## Decision comparisons reviewed 4 December 2026
+
+Scope was the linked guidance pages. The worked cases, alternatives and acceptance tasks are DDM proposals. Project outcomes await testing.
+
+| Source and scope | Finding used |
+| --- | --- |
+| [Baymard applied filters](https://baymard.com/research-articles/how-to-design-applied-filters) | Exposing applied criteria helps shoppers inspect their current selection. |
+| [GOV.UK multiple tasks](https://design-system.service.gov.uk/patterns/complete-multiple-tasks/) and [check answers](https://design-system.service.gov.uk/patterns/check-answers/) | Task organization and reviewing answers before submission address different parts of a service. |
+| [Baymard guest checkout](https://baymard.com/research-articles/make-guest-checkout-prominent) | Guest purchase needs a discoverable entry where the service supports it. |
+| [Microsoft HAX guideline 9](https://www.microsoft.com/en-us/haxtoolkit/guideline/support-efficient-correction/) | People need a way to correct partially wrong generated output. |

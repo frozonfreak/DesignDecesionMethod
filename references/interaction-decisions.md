@@ -70,3 +70,22 @@ Use the relevant table when an interaction could change what people understand, 
 | Virtual tour / panoramic scene | Being able to look around and move between viewpoints answers questions about a place. Compare with a plan and labelled photos. | People can find a location, stay oriented and return from a viewpoint with supported inputs. |
 | Web AR / virtual placement | Judging scale or placement in the user's surroundings materially helps a decision. Compare with measured dimensions and photos. | On supported devices, people understand the limits of placement and scale and can use an equivalent route when AR is unavailable. |
 | Web VR / immersive exhibit | Presence, scale or spatial movement serves the experience's purpose. Compare with a guided desktop or panoramic version. | On target devices and inputs, people can orient, navigate and exit. Evaluate comfort and access against the applicable platform guidance. |
+
+## Finding an item in a collection
+
+A tool-hire catalog serves both a contractor who knows the drill model and a homeowner choosing equipment for the first time. Start both tasks with the same inventory and a simple list. Choose how people find candidates separately from how they reveal more results.
+
+| Decision | Options to compare | Proposed check |
+| --- | --- | --- |
+| Starting point | Search by name or identifier for the contractor. Try categories by job for the homeowner. Offer grouped suggestions only if names genuinely refer to different things. | Locate a named drill and explain why an unfamiliar tool suits the job. |
+| Narrowing | A few categories may suffice. Try facets when size, power supply and availability vary independently. | Identify active criteria, undo the constraint that caused zero results, inspect an item and recover the previous list position and filters. |
+| Location | Compare a list with pickup addresses against a synchronized map and list when geography changes the choice. | Choose a depot along a planned trip. Repeat using addresses and route information in the list alone. |
+| Loading | Compare numbered pages for bounded work and repeat visits, Load more for incremental browsing, and continuous loading for sustained discovery where people can recover their place. | Leave midway, return to the same item and continue without repeating the search. |
+
+## Organizing operational work
+
+A supervisor corrects yesterday's quantity on a phone most mornings. Compare one inline edit with opening a short form. Extra steps earn their place if the supervisor needs related facts to avoid correcting the wrong record. For a first-time supplier submission, compare a single form with a sequence when the first answer determines which evidence is needed. Consider a resumable task list when independent sections can be completed across sessions. Add review before commitment when correction afterward requires another person's intervention.
+
+If the supervisor's day starts with unresolved exceptions, compare a queue with the ordinary record list. For repeated inspections compare master–detail with separate pages on the target device. Record frequency, familiarity, error cost and recovery effort in the existing decision record.
+
+**Proposed check.** Have each role identify the current state, next actor and available action. Interrupt a submission, resume it, edit from review and retry after one part fails. Compare repeated entry and navigation with the simpler flow and check that decision-critical facts remain visible. Use the adopted components and project standards to verify keyboard, touch and assistive-technology operation.

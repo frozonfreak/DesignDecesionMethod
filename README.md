@@ -16,7 +16,7 @@ The opening points above are also published as a page from the `docs/` folder: h
 
 The agent procedure routes UI work across OOUX, GOV.UK, Carbon, Material 3, platform guidelines, and a project's own rules. When relationships shape structure, it requires a short object map and decision record before layout, and it ends with an honest validation status. It does not rank those sources, copy their branding, or claim research or compliance it has not done. This README is for people. The agent reads `SKILL.md`.
 
-Current release: 2.5.0.
+Current release: 2.6.0. See [routing](references/routing.md) for optional collection, operational, commerce and AI editing decisions.
 
 [Interaction and storytelling decisions](references/interaction-decisions.md) covers 37 optional techniques with selection prompts, simpler alternatives, and acceptance checks.
 
@@ -102,7 +102,7 @@ The Agent Skills specification documents this format check, for a folder named `
 skills-ref validate ./design-decision-method
 ```
 
-`evals/evals.json` holds seventeen prompts: the original ten and seven communication/landing-page cases. Give the performing agent only the `prompt` field. Do not include `expected_output` or `expectations`; those are grader-only. Run each prompt in a separate context. Case 10, "Design a logo for my bakery.", is an automatic-trigger test: do not mention or force-load this method in that prompt. Keep normal skill discovery available to test whether the method stays unused. This does not measure usability or time saved.
+`evals/evals.json` holds 23 prompts. Cases 1–17 preserve the baseline. Cases 18–23 cover collection discovery, operational work, purchase, negotiation, AI editing and a narrow copy change. These six cases are unrun. Give the performing agent only the `prompt` field. Do not include `expected_output` or `expectations`; those are grader-only. Run each prompt in a separate context. Case 10, "Design a logo for my bakery.", is an automatic-trigger test: do not mention or force-load this method in that prompt. Keep normal skill discovery available to test whether the method stays unused. This does not measure usability or time saved.
 
 The original ten cases have not been run for 2.2.5, all seventeen remain unrun for 2.3.0, and paired comparisons against 2.4.0 remain unrun. Release 2.4.1 refreshed source records. The 2.4.2 scrollytelling guidance and the 2.5.0 interaction decision reference await behavioural evaluation in agent runs and with page users. A package check cannot show whether an object map happened before layout or whether a task is usable. Report proposed, heuristic, automated, manual, and user-research evidence separately.
 

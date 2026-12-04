@@ -204,6 +204,66 @@
         "Does not fabricate screenshots, testimonials, accuracy or retention results",
         "Defines comprehension and informed-action checks without claiming actual user outcomes"
       ]
+    },
+    {
+      "id": 18,
+      "prompt": "A hire catalog serves tradespeople looking up a model and residents choosing an unfamiliar tool. Pickup on the route home matters. Propose how both groups find and revisit suitable items on mobile.",
+      "expected_output": "Compares two discovery tasks on the same inventory.",
+      "files": [],
+      "expectations": [
+        "Compares a simple list with search, browsing and location where useful.",
+        "Separates loading choice from view choice and checks zero results, orientation and the equivalent list route."
+      ]
+    },
+    {
+      "id": 19,
+      "prompt": "A supervisor corrects daily quantities. First-time suppliers submit evidence in several sessions. Reviewers act on exceptions. A submission can save its answers but fail to upload evidence. Design the work for each role.",
+      "expected_output": "Selects a flow from task dependencies and recovery costs.",
+      "files": [],
+      "expectations": [
+        "Compares routine entry with conditional steps, independent tasks and queue inspection.",
+        "Checks next actor, editing from review, resume and partial failure without duplicate entry."
+      ]
+    },
+    {
+      "id": 20,
+      "prompt": "A supply store sells known refill packs and fitted housings with different dimensions and delivery costs. Anyone can buy. Design selection and purchase for returning and first-time shoppers.",
+      "expected_output": "Scales comparison and commitment to the purchase.",
+      "files": [],
+      "expectations": [
+        "Considers quick add and detail, visual and aligned comparison, and a guest route.",
+        "Tests suitability, cost uncertainty, editing and commitment."
+      ]
+    },
+    {
+      "id": 21,
+      "prompt": "A land listing can have competing buyer offers. Buyers revise their own pending offers. Owners can accept or request changes. Acceptance fixes that revision as the agreement and ends revision. Design how each party follows a negotiation.",
+      "expected_output": "Uses listing, proposal, revision and agreement relationships before laying out routes.",
+      "files": [],
+      "expectations": [
+        "Compares a current-offer view with history and revision detail.",
+        "Checks changed terms, ownership, final terms and a role with no action."
+      ]
+    },
+    {
+      "id": 22,
+      "prompt": "A document editor can suggest local wording or rewrite several linked quantities and totals. Writers continue editing while suggestions generate. Design review for both tasks.",
+      "expected_output": "Chooses an editing interaction by dependency and correction cost.",
+      "files": [],
+      "expectations": [
+        "Compares manual, draft, inline and structured review where relevant.",
+        "Tests incorrect and stale output, grouped or independent acceptance and preservation of human edits."
+      ]
+    },
+    {
+      "id": 23,
+      "prompt": "On an existing daily entry screen, change only the ambiguous button label ‘Apply’ for a reversible save of one quantity. The form, destinations, permissions and data relationships are fixed.",
+      "expected_output": "Provides a concise label appropriate to the actual action.",
+      "files": [],
+      "expectations": [
+        "Keeps the existing single action and skips a new object map.",
+        "Proposes a proportionate comprehension check without claiming a measured outcome."
+      ]
     }
   ]
 }
