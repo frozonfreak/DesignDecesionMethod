@@ -121,6 +121,8 @@ When a form has character or word limits, verify that the displayed counter, acc
 
 State or verify colour roles, typography, meaningful component states, focus, error text, and disabled and read-only behaviour. Decide shape, elevation, navigation, adaptive layout, and motion when relevant. Reuse exact established project roles instead of redesigning them. If upstream verification is unavailable, label it and still define a reviewable proposed choice.
 
+Use a squircle where it extends the established shape language, for example when matching icon containers to the product's brand. If a shape choice materially affects how users recognise or operate a control, record why you chose it and check that users can identify and operate the control with the supported input methods.
+
 ## Expression and materials
 
 Material Expressive and Apple Liquid Glass are options within applicable platform guidance, not universal definitions of modern design. Use emphasis sparingly, according to the hierarchy and purpose of the screen. Restrained and expressive designs are both valid when they serve that purpose. Do not apply a quota for key moments or for trends such as gradients, glass, or oversized type.

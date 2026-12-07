@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.6.1 — 2026-12-07
+
+- Adds a squircle example to the existing shape guidance and calls for validation when shape affects control recognition or operation.
+
 ## 2.6.0 — 2026-12-04
 
 - Adds optional comparisons and proposed acceptance tasks for collection discovery, operational work, direct purchase and negotiation, and AI editing.

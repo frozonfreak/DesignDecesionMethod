@@ -16,7 +16,7 @@ The opening points above are also published as a page from the `docs/` folder: h
 
 The agent procedure routes UI work across OOUX, GOV.UK, Carbon, Material 3, platform guidelines, and a project's own rules. When relationships shape structure, it requires a short object map and decision record before layout, and it ends with an honest validation status. It does not rank those sources, copy their branding, or claim research or compliance it has not done. This README is for people. The agent reads `SKILL.md`.
 
-Current release: 2.6.0. See [routing](references/routing.md) for optional collection, operational, commerce and AI editing decisions.
+Current release: 2.6.1. See [routing](references/routing.md) for optional collection, operational, commerce and AI editing decisions.
 
 [Interaction and storytelling decisions](references/interaction-decisions.md) covers 37 optional techniques with selection prompts, simpler alternatives, and acceptance checks.
 
