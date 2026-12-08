@@ -19,6 +19,8 @@ Treat landing pages and portfolios as communication and evaluation experiences; 
 
 When a change affects purpose, hierarchy, composition, density, or responsive behaviour, record a compact direction statement, including on an existing themed screen. Skip it when the change does not affect those decisions. Keep it brief and proportional. Do not demand a second long document.
 
+For material composition changes, use [Adaptive Experience Composition](adaptive-composition.md) to check coverage, representation, and the combined experience before settling on a direction.
+
 - **Content hierarchy:** Identify what must be understood first, what supports a decision, and what can be disclosed later. A reading experience may prioritize narrative; an operator may prioritize the current object and its state.
 - **Composition and density:** Choose structure from content and tasks. Consider editorial sections, split views, master/detail, canvases, comparison tables or focused flows. Neither minimalism nor density is a universal objective. Whitespace must support grouping and reading rather than conceal necessary information.
 - **Typography:** Reuse the selected system's scale or define a coherent role-based scale for a documented bespoke direction. Specify hierarchy and reading fit; account for language, text expansion, font support and zoom. Do not equate large headings with modernity.

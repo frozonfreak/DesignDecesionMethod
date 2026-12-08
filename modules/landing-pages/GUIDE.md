@@ -1,6 +1,6 @@
 # Landing pages — ULPG module
 
-**Module version:** 0.4.0 · **Integration revision:** 1 · **DDM release:** 2.5.0
+**Module version:** 0.4.0 · **Integration revision:** 1 · **DDM release:** 2.7.1
 
 This is the integrated Universal Landing Page Guide (ULPG) v0.4.0. Its twenty numbered sections retain their source wording and MUST/SHOULD/MAY levels. The source has section identifiers, not individual requirement IDs; migration IDs in `traceability.json` identify source lines without pretending they were upstream IDs. See [provenance](PROVENANCE.md) and the retained [license](LICENSE).
 
@@ -11,6 +11,8 @@ Read this entry point only for landing pages, homepages, product introductions, 
 For a narrow change, reuse established audience, entry-pattern and navigation decisions; verify only affected requirements and supported journeys. Record a new rationale when those decisions change. A copy edit does not require a new page brief, object map or full-page audit. This scoping rule selects applicable work; it does not downgrade an applicable MUST. Do not claim unchecked page-wide conformance. Use DDM's existing conditional map gate and decision record; the templates below are optional scaffolds, not additional mandatory documents.
 
 DDM owns the general method, system-selection precedence and object-map gate. This module is the authority for landing-page-specific entry, navigation, communication, trust, demonstrations, maintenance and page evaluation. An adopted Web HIG remains the independent authority for interface behavior and its conformance contract. ULPG's technical measurement contract is retained; satisfy overlapping obligations with the same evidence rather than duplicate implementations or checks. Resolve conflicts using section 17 and DDM's project-context rules; record deviations and never silently weaken binding obligations.
+
+For new pages, material composition changes or reviews of whole-page sufficiency, use DDM's [shared composition guidance](../../references/adaptive-composition.md) and the [landing-page composition supplement](adaptive-composition.md). For narrow changes with an established composition, follow the existing scoping rule above.
 
 | Sections | Read when | File |
 |---|---|---|

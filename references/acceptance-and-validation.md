@@ -14,6 +14,12 @@ Label each target as evidence-based (from the brief, a standard, or data) or pro
 - **Repeated operational task.** Compare completion time and correction frequency against the existing workflow under comparable conditions. Any state that must stay meaningful when the view changes (for example a selected row under a filter) stays visible where the user acts, not only in a status message.
 - **Form.** Valid entries survive a validation error, and the route to correct the error is clear. Test this manually. Measure completion separately if research is available.
 
+## Whole-experience checks
+
+For material composition changes, use the [shared composition guidance](adaptive-composition.md) to select checks for the affected journey. Give candidates the same tasks, verified facts and supported actions. Use comparable devices, input and conditions when testing. Examples include finding a material condition before committing, explaining a demonstrated workflow, completing recurring work with fewer corrections, or resuming after an interruption with prior work intact. Check that decision-critical information and actions remain usable across relevant layouts and fallback routes.
+
+Reviewing a concept can establish that the design shows a route or condition. Observing representative users can reveal whether they find and understand it. Treat clicks, dwell time and scroll depth as behaviour or exposure signals. A claim about comprehension, trust or the cause of a change needs evidence that measures that outcome directly.
+
 ## Communication and landing-page checks
 
 For landing pages and related entry experiences, use `modules/landing-pages/validation.md` relative to the skill root as the authority for page-specific acceptance and non-regression checks. Its outcome (pass/fail/not applicable/unverified) is separate from the validation method. Keep DDM's general evidence levels below; the module's “heuristically reviewed”, “automatically checked”, “manually tested” and “user-research validated” correspond to those same levels, not stronger evidence. A proposed result is unverified.

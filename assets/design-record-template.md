@@ -41,6 +41,17 @@ When adopting a component or pattern: exact source/library/version, maturity (up
 
 When text limits apply: counting unit and locale, displayed limit and backend rule, supported languages/browser fallback, and boundary-test status:
 
+### Adaptive Experience Composition (optional)
+
+For material composition changes, capture the following here or inline in the existing brief or record. Reuse evidence and coverage already captured elsewhere.
+
+| Question, task or decision | Needed fact, action or evidence | Priority and reason | Placement, route and medium | Source or evidence status |
+|---|---|---|---|---|
+
+- Feasible alternatives and how they cover the same needs:
+- Combined demands across the affected journey (reading, search, recall, input, waiting and interruptions):
+- Selected composition, rationale and open gaps:
+
 ## 4. Acceptance criteria
 
 | Task, audience, device | Expected outcome | Check or metric | Target (proposed or evidence-based) | Method | Result (or "not tested") |

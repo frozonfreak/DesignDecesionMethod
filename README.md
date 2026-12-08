@@ -16,7 +16,9 @@ The opening points above are also published as a page from the `docs/` folder: h
 
 The agent procedure routes UI work across OOUX, GOV.UK, Carbon, Material 3, platform guidelines, and a project's own rules. When relationships shape structure, it requires a short object map and decision record before layout, and it ends with an honest validation status. It does not rank those sources, copy their branding, or claim research or compliance it has not done. This README is for people. The agent reads `SKILL.md`.
 
-Current release: 2.6.1. See [routing](references/routing.md) for optional collection, operational, commerce and AI editing decisions.
+Current release: 2.7.1. See [routing](references/routing.md) for optional collection, operational, commerce and AI editing decisions.
+
+[Adaptive Experience Composition](references/adaptive-composition.md) helps compare how information, media and interactions work together across a journey. Use it for new experiences, major redesigns, material purpose, hierarchy or density changes, competing techniques, and reviews of information sufficiency. Reuse the existing record. Narrow edits with unchanged composition use the established direction.
 
 [Interaction and storytelling decisions](references/interaction-decisions.md) covers 37 optional techniques with selection prompts, simpler alternatives, and acceptance checks.
 
@@ -27,6 +29,7 @@ design-decision-method/
 ├── SKILL.md                          core procedure
 ├── references/
 │   ├── modern-design.md              purpose-based presentation, specialist extension
+│   ├── adaptive-composition.md       journey coverage, representation and alternatives
 │   ├── interaction-decisions.md     technique selection, alternatives and acceptance checks
 │   ├── audience-and-page-patterns.md optional marketing questions and evidence prompts
 │   ├── routing.md                    which guidance for which problem
@@ -37,6 +40,7 @@ design-decision-method/
 │   └── sources.md                    lookup routes and verification
 ├── modules/landing-pages/            conditionally loaded ULPG 0.4.0 (see GUIDE.md)
 ├── evals/landing-pages/              five combined scenarios and protocol.md
+├── evals/adaptive-composition.md     paired comparison protocol for cases 24–31
 ├── assets/design-record-template.md  object map and decision record
 ├── evals/evals.json                  test prompts
 ├── agents/openai.yaml                optional metadata for hosts that read it
@@ -53,6 +57,8 @@ DDM includes ULPG v0.4.0 as a first-class, conditionally loaded module, integrat
 `modules/landing-pages/GUIDE.md` routes to entry-and-navigation.md, content-and-trust.md, interaction-and-demonstrations.md, technical-quality.md and validation.md. All twenty ULPG sections retain their wording and levels. `traceability.md` and `traceability.json` map section/requirement retention; `PROVENANCE.md` records source and boundaries. `references.md`, LICENSE, templates (page-brief.md, review.md, decision-record.md, performance-budget.md and third-party-inventory.md), and examples (editorial-review.md and entry-pattern-regression.md) travel with the module. The module remains internally versioned separately from DDM; Web HIG is independent.
 
 The original seventeen cases remain unchanged in evals/evals.json. `evals/landing-pages/cases.json` supplies five same-brief fixtures; `evals/landing-pages/protocol.md` defines the three preservation suites. Source retention and packaging can be checked automatically. Paired agent behavior and implemented-page outcomes remain unverified; this integration does not retire the ULPG repository. The root DDM license remains unchanged, and the module retains ULPG contributors' separate MIT notice.
+
+For material landing-page composition work, the [DDM-authored supplement](modules/landing-pages/adaptive-composition.md) adapts the shared method using the existing ULPG page brief. The [composition evaluation protocol](evals/adaptive-composition.md) defines the new paired evaluation suite. Full paired runs are pending.
 
 ## Install
 

@@ -9,6 +9,8 @@ Use the relevant table when an interaction could change what people understand, 
 3. Use the existing decision record for consequential choices. Note the intended outcome, alternatives considered, rationale, fallback or recovery, and observable acceptance criteria. Use [the validation reference](acceptance-and-validation.md) to label the evidence.
 4. Test the outcome suited to the task, such as explaining a change, finding a detail, making an informed comparison or completing an action. Where applicable, check keyboard and touch use, focus, zoom and reflow, reduced motion, slow or unavailable media, and performance on representative devices. Reserve claims about user outcomes for observed evidence.
 
+When multiple techniques compete for attention across the same journey, apply the [combined-demand review](adaptive-composition.md#review-combined-demand) alongside the per-technique checks above.
+
 ## Scroll-driven storytelling and navigation
 
 | Technique | When to consider it | What to verify |

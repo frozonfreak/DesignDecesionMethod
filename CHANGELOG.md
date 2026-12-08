@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.7.1 — 2026-12-08
+
+- Adds Adaptive Experience Composition to the existing workflow for material composition decisions. Covers information and task needs, suitable representations, combined demand, whole-experience alternatives and evidence-driven refinement.
+- Adds an optional section to the design record and a DDM-authored landing-page supplement that reuses the ULPG page brief. Preserves ULPG 0.4.0 integration revision 1 and its source requirements.
+- Adds eight evaluation cases and a paired comparison protocol. Full paired evaluations and user outcomes remain unverified.
+
 ## 2.6.1 — 2026-12-07
 
 - Adds a squircle example to the existing shape guidance and calls for validation when shape affects control recognition or operation.

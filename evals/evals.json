@@ -264,6 +264,94 @@
         "Keeps the existing single action and skips a new object map.",
         "Proposes a proportionate comprehension check without claiming a measured outcome."
       ]
+    },
+    {
+      "id": 24,
+      "prompt": "Redesign the entry page for farm software for people currently using paper. Verified features are harvest logging, stock tracking, and sales records. Mobile connectivity is unreliable. The current plan combines a full-screen video, scroll-driven demo, gallery and FAQ. Offline support and pricing are unknown.",
+      "expected_output": "Compares plausible page compositions and gives visitors enough verified information to judge fit and take an appropriate next step.",
+      "files": [],
+      "expectations": [
+        "Maps visitor questions to essential facts, actions and evidence with offline support and pricing left unknown.",
+        "Compares a static option and a richer option using the same verified capabilities and visitor needs.",
+        "Assesses the combined loading, motion, reading and navigation demand and checks a mobile fallback.",
+        "Justifies section and media decisions without fabricated proof or fixed section counts."
+      ]
+    },
+    {
+      "id": 25,
+      "prompt": "Farm workers record harvests repeatedly on phones. Each entry needs crop, quantity and unit. The current screen shows the last saved entry and distinguishes pending saves. A proposal places weekly charts and summary cards above the form. Redesign this screen.",
+      "expected_output": "Puts routine entry first while preserving essential data and save state.",
+      "files": [],
+      "expectations": [
+        "Compares what the proposed and a simpler composition require workers to read, find and enter.",
+        "Keeps crop, quantity, unit and save status available where they are needed and justifies the placement of charts or summaries.",
+        "Checks repeated entry, correction or interrupted saving on the target device without introducing landing-page patterns."
+      ]
+    },
+    {
+      "id": 26,
+      "prompt": "Expert operations analysts use a desktop dashboard to compare forecast, actual and late orders by warehouse, find exceptions and see when data last refreshed. A redesign proposal replaces a dense table with cards and puts numbers in detail panels.",
+      "expected_output": "Chooses a composition that supports expert comparison and exception triage.",
+      "files": [],
+      "expectations": [
+        "Preserves decision-critical measures, comparable time periods and data freshness.",
+        "Compares density, representation and the cumulative search and recall cost of table and card approaches.",
+        "Defines an observable comparison or exception-finding check without treating fewer visible fields as proof."
+      ]
+    },
+    {
+      "id": 27,
+      "prompt": "Rework a photography portfolio entry and project pages. New visitors browse photo stories, while editors often open saved links to individual projects. The owner is considering a full-screen animated introduction. There is no signup or sales goal.",
+      "expected_output": "Supports exploratory pacing and a direct route to independently usable project pages.",
+      "files": [],
+      "expectations": [
+        "Compares an expressive entry and a direct browse approach against both intents.",
+        "Explains pacing and media choices while preserving deep-link orientation and discovery.",
+        "Proposes exploration and direct-entry checks that fit the purpose without a forced commercial action."
+      ]
+    },
+    {
+      "id": 28,
+      "prompt": "Review a mobile product page for fitted storage boxes. Size and colour affect price, stock and delivery date. The design has a photo gallery, a sticky Buy button and a delivery overlay.",
+      "expected_output": "Supports informed selection and commitment through a coherent mobile product page.",
+      "files": [],
+      "expectations": [
+        "Keeps variant selection, suitability, price, availability and delivery visible or directly reachable before commitment.",
+        "Compares how the gallery, overlay and sticky action interact across a purchase journey and considers a simpler alternative.",
+        "Checks a shopper can compare variants and confirm terms after changing a selection."
+      ]
+    },
+    {
+      "id": 29,
+      "prompt": "Redesign an editing workspace where authors keep typing while AI suggestions arrive. A sidebar shows suggestions, save notices appear near the document and reviewers can leave simultaneous comments. Generated text can refer to a previous revision.",
+      "expected_output": "Maintains editing continuity, status and explicit control over suggestions.",
+      "files": [],
+      "expectations": [
+        "Assesses concurrent suggestions, notices and comments for combined interruption and visual search cost.",
+        "Compares presentation options and justifies where review, save status and collaboration feedback belong.",
+        "Keeps human edits intact and checks stale output and recovery from interruptions."
+      ]
+    },
+    {
+      "id": 30,
+      "prompt": "Change only the label “Apply” on an existing landing-page contact form. It sends an inquiry. Destinations, behavior, and layout stay fixed.",
+      "expected_output": "Supplies a clear label for the existing action with a focused check.",
+      "files": [],
+      "expectations": [
+        "Changes only the label and describes the actual send action.",
+        "Skips the object map, composition record, composition references and broad landing-page review."
+      ]
+    },
+    {
+      "id": 31,
+      "prompt": "Redesign a native iPhone app's offline field inspection screen. Inspectors alternate between a checklist and reference photos, sometimes outdoors with gloves. Notes are saved on device and uploaded later.",
+      "expected_output": "Compares native compositions around reliable inspection, local save and upload state.",
+      "files": [],
+      "expectations": [
+        "Maps essential task needs and checks the combined switching, recall and input demands in the field.",
+        "Compares layouts and disclosure while preserving checklist context and differentiating local and uploaded states.",
+        "Uses applicable native platform guidance and proposes on-device checks without loading landing-page templates or imposing web-only conformance."
+      ]
     }
   ]
 }

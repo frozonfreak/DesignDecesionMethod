@@ -4,8 +4,8 @@ description: >-
   Decide and record design choices before building any UI. Use whenever a task involves designing, reviewing, or implementing screens, flows, forms, navigation, dashboards, landing pages, wireframes, mockups, prototypes, or UI copy for web, Android, iOS, or cross-platform products (operational, editorial, exploratory, commerce, creative, collaborative, or AI-enabled), even if the user never mentions design methods. Routes work across OOUX/ORCA object mapping, GOV.UK, Carbon, Material 3, platform guidance such as Apple's HIG, and the project's own guidelines; requires an object map and decision record before layout when relationships shape structure; checks accessibility against WCAG 2.2 AA. Not for standalone logo, icon, or social-image generation, or for inventing a new visual system.
 compatibility: Any agent that supports the Agent Skills format (SKILL.md). No network access or special tools required; writing files is optional and has an inline fallback.
 metadata:
-  version: "2.6.1"
-  updated: "2026-12-07"
+  version: "2.7.1"
+  updated: "2026-12-08"
   formerly: "verso"
 ---
 
@@ -78,6 +78,8 @@ For a new visual surface, state the colour roles, type scale, shape, motion, foc
 
 For each important view define its purpose, orientation, decision-critical information, relevant actions, secondary content, and supporting detail.
 
+Use [Adaptive Experience Composition](references/adaptive-composition.md) for a new experience, a major redesign, a material change to purpose, hierarchy or density, competing presentation techniques, or a review of composition or information sufficiency. Across the affected views or journey, check what people need at each decision, how the representations and interactions work together, and how a plausible alternative would perform. Reuse the existing brief and decision record. If a narrow edit leaves composition intact, keep the established direction.
+
 - Show context, status, and next actions early. Keep comparisons, consequences, warnings, and recovery visible at the point of decision.
 - Group by user concepts and tasks. Keep names consistent, and give numbers units, periods, and comparisons.
 - Reveal optional complexity progressively. Choose formats by need: tables to compare, lists to scan, charts for trends, forms to enter data.
@@ -89,6 +91,8 @@ For each important view define its purpose, orientation, decision-critical infor
 Deliver the requested artifact (spec, mockup, prototype, or code), the consequential decisions and assumptions, and a short validation status. Keep framework names out of end-user flows and UI copy.
 
 Define a few observable acceptance criteria matched to the experience purpose (comprehension, discovery, informed purchase, creative control, or task execution) before validating, and label each result by its evidence level: proposed, heuristic review, automated check, manual test, or user research. A mockup can show routes and states but cannot establish task-completion rates. Read `references/acceptance-and-validation.md` for the record format.
+
+When composition changes materially, check the affected journey as a whole. Compare with the current design or another feasible composition where useful. Record coverage gaps or friction that warrant refinement and the evidence for each finding.
 
 For reviews, label each finding keep, change, or defer, and present speculative additions as optional. Record the versions you relied on: this skill (see `metadata.version`), the design system, and the project guidelines, or "none supplied".
 
@@ -116,6 +120,7 @@ Choose the least complex solution that is adequate.
 | When | Read |
 |---|---|
 | Establishing experience purpose, composition, or specialist requirements | `references/modern-design.md` |
+| New experience, major redesign, material purpose/hierarchy/density change, competing techniques, or a composition or sufficiency review | `references/adaptive-composition.md` |
 | Choosing an interaction that could change comprehension, discovery, comparison, inspection or task completion | `references/interaction-decisions.md` |
 | Landing pages, homepages, product/campaign/service introductions, portfolios or editorial entry pages | `modules/landing-pages/GUIDE.md` |
 | Marketing communication needs audience-specific visitor questions or evidence prompts | `references/audience-and-page-patterns.md` |
