@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.7.3 — 2026-12-08
+
+- Separates the README's package verification instructions from its agent evaluation instructions and links each suite to its protocol.
+
 ## 2.7.2 — 2026-12-08
 
 - Updates the evaluation documentation to include cases 24–31 and their comparison protocol.

@@ -16,7 +16,7 @@ The opening points above are also published as a page from the `docs/` folder: h
 
 The agent procedure routes UI work across OOUX, GOV.UK, Carbon, Material 3, platform guidelines, and a project's own rules. When relationships shape structure, it requires a short object map and decision record before layout, and it ends with an honest validation status. It does not rank those sources, copy their branding, or claim research or compliance it has not done. This README is for people. The agent reads `SKILL.md`.
 
-Current release: 2.7.2. See [routing](references/routing.md) for optional collection, operational, commerce and AI editing decisions.
+Current release: 2.7.3. This patch clarifies how to run the evaluation suites and verify an export. See the [changelog](CHANGELOG.md) for release history and [routing](references/routing.md) for optional collection, operational, commerce and AI editing decisions.
 
 [Adaptive Experience Composition](references/adaptive-composition.md) helps compare how information, media and interactions work together across a journey. Use it for new experiences, major redesigns, material purpose, hierarchy or density changes, competing techniques, and reviews of information sufficiency. Reuse the existing record. Narrow edits with unchanged composition use the established direction.
 
@@ -56,9 +56,7 @@ DDM includes ULPG v0.4.0 as a first-class, conditionally loaded module, integrat
 
 `modules/landing-pages/GUIDE.md` routes to entry-and-navigation.md, content-and-trust.md, interaction-and-demonstrations.md, technical-quality.md and validation.md. All twenty ULPG sections retain their wording and levels. `traceability.md` and `traceability.json` map section/requirement retention; `PROVENANCE.md` records source and boundaries. `references.md`, LICENSE, templates (page-brief.md, review.md, decision-record.md, performance-budget.md and third-party-inventory.md), and examples (editorial-review.md and entry-pattern-regression.md) travel with the module. The module remains internally versioned separately from DDM; Web HIG is independent.
 
-The original seventeen cases remain unchanged in evals/evals.json. `evals/landing-pages/cases.json` supplies five same-brief fixtures; `evals/landing-pages/protocol.md` defines the three preservation suites. Source retention and packaging can be checked automatically. Paired agent behavior and implemented-page outcomes remain unverified; this integration does not retire the ULPG repository. The root DDM license remains unchanged, and the module retains ULPG contributors' separate MIT notice.
-
-For material landing-page composition work, the [DDM-authored supplement](modules/landing-pages/adaptive-composition.md) adapts the shared method using the existing ULPG page brief. The [composition evaluation protocol](evals/adaptive-composition.md) defines the new paired evaluation suite. Full paired runs are pending.
+For material landing-page composition work, the [DDM-authored supplement](modules/landing-pages/adaptive-composition.md) adapts the shared method using the existing ULPG page brief. See [Evaluations](#evaluations) for the source-retention checks and agent comparison suites.
 
 ## Install
 
@@ -100,24 +98,13 @@ DDM can work with other applicable interface guidelines. When a project has no i
 - Any content change needs a new version in `SKILL.md` metadata, the manifest, and the changelog.
 - There is no automated freshness service. Re-check a source when you rely on it, and record what you actually opened.
 
-## Check it
+## Verify an export
 
-The Agent Skills specification documents this format check, for a folder named `design-decision-method`. The `skills-ref` tool was unavailable for 2.3.0; no portable-format validator result is claimed for 2.4.0. The installed skill-creator quick validator was attempted and rejected the pre-existing `compatibility` field; it is narrower than the portable format. That result is not treated as a reason to remove existing portable metadata. The repository's release and integrity checks passed, and both archives were generated; these are package checks, not behavioural evidence.
+The Agent Skills format check uses the extracted folder named `design-decision-method`. Portable-format validation has not been run for this release.
 
 ```
 skills-ref validate ./design-decision-method
 ```
-
-Cases 1–17 in `evals/evals.json` preserve the original baseline. Cases 18–23 cover collection discovery, operational work, purchase, negotiation, AI editing and a narrow copy change. These six cases are unrun. Cases 24–31 cover Adaptive Experience Composition and follow the [paired comparison protocol](evals/adaptive-composition.md). Give each performing agent only the raw prompt and its listed files in a fresh context. Keep `expected_output` and `expectations` for grading. Case 10, "Design a logo for my bakery.", checks automatic discovery. Give the agent the prompt with normal skill discovery available, without invoking DDM.
-
-The original ten cases have not been run for 2.2.5, all seventeen remain unrun for 2.3.0, and paired comparisons against 2.4.0 remain unrun. Release 2.4.1 refreshed source records. The 2.4.2 scrollytelling guidance and the 2.5.0 interaction decision reference await behavioural evaluation in agent runs and with page users. A package check cannot show whether an object map happened before layout or whether a task is usable. Report proposed, heuristic, automated, manual, and user-research evidence separately.
-
-For the planned baseline/candidate comparison:
-
-1. Preserve a 2.2.5 package and run the original ten cases in independent contexts before evaluating the candidate. Save the actual outputs and grade against the original expectations.
-2. Run all seventeen cases against both 2.2.5 and 2.3.0, reusing baseline outputs only when model, settings, prompt, context, tools and scoring conditions match. Give each performer a fresh context, the same raw brief and only the skill release under test; keep grader expectations hidden. For case 10, test automatic discovery rather than explicit invocation.
-3. Grade process correctness, information sufficiency, WebHIG independence, system preservation, actionable reasoning, unnecessary process and evidence honesty. Record model/settings, available tools, loaded reference scope, output token counts (or label a length proxy), and verbosity overhead. Distinguish a with-method/without-method study from this version comparison.
-4. Investigate every original-case regression individually; do not average it away. New cases must add useful decisions without extra irrelevant maps, forced CTAs, brand changes or fabricated claims. Save per-case output, grading rationale and tested/untested status in the ignored output directory configured in `.gitignore` or outside the package. Behavioural observations do not establish end-user usability or conversion.
 
 From the repository root, after Python 3 is available:
 
@@ -128,6 +115,14 @@ python scripts/package_release.py
 ```
 
 `validate_release.py` checks YAML and JSON structure, version agreement, evaluation ids and fields, nested local references and Markdown links, module source retention, manifest coverage, file hashes, and the canonical checksum. `test_integrity.py` checks the preserved 23 DDM cases and five ULPG fixtures against the pre-composition baseline, requires the eight composition scenarios and their packaged resources, exercises rejection of invalid copies, and validates an extracted export. `package_release.py` writes `dist/design-decision-method.zip` and `dist/design-decision-method.skill`, each with the enclosing `design-decision-method/` folder. The export contains the skill files listed above. Repository scripts, CI, and ignore rules stay in git and are not part of the skill package. On Windows, `py -3` works in place of `python`.
+
+## Evaluations
+
+- Cases 1–17 in [the core suite](evals/evals.json) preserve the original DDM baseline. For case 10, give the agent the logo brief with normal skill discovery available and without invoking DDM.
+- Cases 18–23 cover collection discovery, operational work, purchase, negotiation, AI editing and a narrow copy change. Cases 24–31 cover composition and use the [paired comparison protocol](evals/adaptive-composition.md).
+- The five fixtures in [evals/landing-pages/cases.json](evals/landing-pages/cases.json) use the [ULPG preservation protocol](evals/landing-pages/protocol.md).
+
+Give performers the raw prompt and its listed files in a fresh context. Reserve `expected_output` and `expectations` for grading. Full paired agent evaluations remain pending. Package checks establish source and export integrity. Agent observations and end-user outcomes require separate evidence.
 
 ## Keeping it current
 
