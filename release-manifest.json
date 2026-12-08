@@ -1,5 +1,5 @@
 {
-  "version": "2.7.1",
+  "version": "2.7.2",
   "updated": "2026-12-08",
   "modules": {
     "landing-pages": {
@@ -7,20 +7,20 @@
       "integration_revision": 1
     }
   },
-  "canonical_sha256": "e8e1c296dab6783be77c864c50fd9f677b189dfc37310554b00a82b0f5882959",
+  "canonical_sha256": "d60411f23a64c359a1b3abd8932772edfc9b7f31f1bca7806ecc2713b09165a4",
   "algorithm": "SHA-256 of sorted relative UTF-8 paths, NUL, exact file bytes, NUL; excludes manifest",
   "files": {
-    "CHANGELOG.md": "0490e122d1a31c03e3fbdf6909b4790d014bd83ad282f61b42ae38c98b3dd5a4",
+    "CHANGELOG.md": "1a1a5ce4c778a600f9fa637aa18b5e92d8999872bc468c50913401fb7d0bcd6f",
     "LICENSE": "04cc7f554dfcc8d63ec42721dce4c549c092c051a17005ef5708677731ecf682",
-    "README.md": "773d069e33344e04f7b06281b1c43364aac7cf5b55874f5f087deb88e81cb920",
-    "SKILL.md": "2221aec9ee7d8456a76f6b59f4e848e90142e7f23a0984689b2a96d572a625db",
+    "README.md": "005d91325e26dd31895a048471a7fcaedadcafc4904a8ce4dd454d337e39b738",
+    "SKILL.md": "dddeeeb02d190c41ab7b503ea5490e92c6a15a3e99265454d8f3bbf04f669792",
     "agents/openai.yaml": "39407aabd0d553c81405fa0e27dda00d5b7ce23c3680bfb700531ea15db6f631",
     "assets/design-record-template.md": "c6a4821935b0c94595e5b0f47d8dd28b6de42c417ded79be57ee1c3f3be39e19",
-    "evals/adaptive-composition.md": "595693f5f351555ff7304889949fb14c29d1831332292029a4f85e3b7bb8aa90",
+    "evals/adaptive-composition.md": "4b724a8aaa958c221d3a7f7092a7d91e0766109eb3391f42174c00bb740ff1cf",
     "evals/evals.json": "1298022e006b1c6bcba7ce6797c2c82fbf4cebc68e905a1cc6d193b0b3451471",
     "evals/landing-pages/cases.json": "80fa1375a941b5d0b43a5ab0e5deb57bd956fba4c6f11625127455b7395d33f8",
     "evals/landing-pages/protocol.md": "2a3e64cfe27fcb3d5c9afeb2dc861474d2705b4201634ac1237ae054fe59a752",
-    "modules/landing-pages/GUIDE.md": "c0ac1cb82957d66a712405eaaa35cadafc4ab85df91824d92545b93524df7de2",
+    "modules/landing-pages/GUIDE.md": "9431df82899802cf689d04e1a9a0c0ef4631b680fc69e069a17adbf74d3ab518",
     "modules/landing-pages/LICENSE": "f9925bdbc92c5d326461296de18cec610f9fb8fd2ce6e48713432fdbcbb8874a",
     "modules/landing-pages/PROVENANCE.md": "93e4e15e0509a6567abced37e53e7308e3dbd5b5620cb95615a1782df9f9f7a4",
     "modules/landing-pages/adaptive-composition.md": "b862c9e9833d34b8b8452a5d9f8c6352d4286d19a08cd708480685e7f5712954",

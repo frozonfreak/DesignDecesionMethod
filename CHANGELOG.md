@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.7.2 — 2026-12-08
+
+- Updates the evaluation documentation to include cases 24–31 and their comparison protocol.
+- Adds integrity regressions for the 23 pre-composition DDM cases, the five ULPG fixtures, and the composition scenarios and export resources. Full paired agent runs remain pending.
+
 ## 2.7.1 — 2026-12-08
 
 - Adds Adaptive Experience Composition to the existing workflow for material composition decisions. Covers information and task needs, suitable representations, combined demand, whole-experience alternatives and evidence-driven refinement.

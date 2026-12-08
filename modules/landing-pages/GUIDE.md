@@ -1,6 +1,6 @@
 # Landing pages — ULPG module
 
-**Module version:** 0.4.0 · **Integration revision:** 1 · **DDM release:** 2.7.1
+**Module version:** 0.4.0 · **Integration revision:** 1 · **DDM release:** 2.7.2
 
 This is the integrated Universal Landing Page Guide (ULPG) v0.4.0. Its twenty numbered sections retain their source wording and MUST/SHOULD/MAY levels. The source has section identifiers, not individual requirement IDs; migration IDs in `traceability.json` identify source lines without pretending they were upstream IDs. See [provenance](PROVENANCE.md) and the retained [license](LICENSE).
 

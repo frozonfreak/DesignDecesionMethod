@@ -1,6 +1,6 @@
 # Adaptive Experience Composition evaluation protocol
 
-Compare DDM 2.6.1 (`afde770`) with DDM 2.7.1. Use cases 24–31 in [the DDM evaluation suite](evals.json). Keep cases 1–23 and the [landing-page preservation protocol](landing-pages/protocol.md) intact.
+Compare DDM 2.6.1 (`afde770`) with DDM 2.7.2. Use cases 24–31 in [the DDM evaluation suite](evals.json). Keep cases 1–23 and the [landing-page preservation protocol](landing-pages/protocol.md) intact.
 
 1. Run each case in fresh contexts with matched model, settings, tools and accessible raw evidence. Pin the same Web HIG revision in both conditions when it applies. Give performers only the raw prompt and its files. Keep `expected_output`, `expectations`, other runs and grades out of their context.
 2. Record the release, model, settings, tools, inputs, references actually loaded, map decision and timing, output, elapsed time and token count or a labelled length proxy. Store execution evidence in the ignored `evals/output/` directory.

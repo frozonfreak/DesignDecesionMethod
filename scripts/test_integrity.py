@@ -9,7 +9,9 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-from release_lib import INCLUDE_FILES, MANIFEST_NAME, SKILL_DIR, validate_release, write_manifest
+from release_lib import (
+    INCLUDE_FILES, MANIFEST_NAME, SKILL_DIR, sha256_bytes, validate_release, write_manifest,
+)
 from package_release import archive_bytes
 
 
@@ -29,6 +31,18 @@ def main() -> int:
     root = Path(__file__).resolve().parents[1]
     errors = validate_release(root)
     require(not errors, "clean tree failed validation:\n" + "\n".join(errors))
+
+    # Pin the pre-composition fixtures from DDM 2.6.1 (afde770), independent of the release manifest.
+    core_cases = json.loads((root / "evals/evals.json").read_text(encoding="utf-8"))["evals"]
+    combined_cases = json.loads((root / "evals/landing-pages/cases.json").read_text(encoding="utf-8"))["evals"]
+    preserved_cases = (
+        ("DDM cases 1–23", core_cases[:23], "d4756599cc695521132e2454d28fa84dfb7f31af53c82f9e6feab1b6ba1126cb"),
+        ("five ULPG fixtures", combined_cases, "a42a34da5283830478ca28b86af2f4e1f0247e628aaf50feeaa7c257d8b2b988"),
+    )
+    for label, cases, expected_hash in preserved_cases:
+        normalized = json.dumps(cases, sort_keys=True, ensure_ascii=True).encode("utf-8")
+        require(sha256_bytes(normalized) == expected_hash, f"{label} changed from DDM 2.6.1")
+    require([case["id"] for case in core_cases[23:31]] == list(range(24, 32)), "composition cases 24–31 are missing")
 
     with tempfile.TemporaryDirectory() as temp_name:
         temp = Path(temp_name)
@@ -134,6 +148,12 @@ def main() -> int:
         with zipfile.ZipFile(archive_path) as archive:
             names = archive.namelist()
             require(all(name.startswith(f"{SKILL_DIR}/") for name in names), "export is missing the enclosing folder")
+            for rel in (
+                "references/adaptive-composition.md",
+                "modules/landing-pages/adaptive-composition.md",
+                "evals/adaptive-composition.md",
+            ):
+                require(f"{SKILL_DIR}/{rel}" in names, f"export omitted composition resource {rel}")
             for rel in (*INCLUDE_FILES, MANIFEST_NAME):
                 archived = f"{SKILL_DIR}/{rel}"
                 require(archived in names, f"export omitted {rel}")
